@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manisha Exam Registration</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+header {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero {
+    height: 250px;
+    background: url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b") center/cover;
+}
+
+.container {
+    width: 90%;
+    max-width: 450px;
+    margin: -50px auto 30px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+    color: #ff758c;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #ff758c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e84a6a;
+}
+
+.success {
+    color: green;
+    text-align: center;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    color: white;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 Manisha Exam Registration</h1>
+    <p>Register for your exams easily</p>
+</header>
+
+<div class="hero"></div>
+
+<div class="container">
+    <h2>Register Now</h2>
+
+    <form id="form">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+
+        <select required>
+            <option value="">Select Exam</option>
+            <option>Mathematics</option>
+            <option>Science</option>
+            <option>English</option>
+            <option>Computer Science</option>
+        </select>
+
+        <input type="date" required>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p class="success" id="msg"></p>
+</div>
+
+<footer>
+    <p>© 2026 Manisha Portal</p>
+</footer>
+
+<script>
+document.getElementById("form").addEventListener("submit", function(e){
+    e.preventDefault();
+    let name = document.getElementById("name").value;
+    document.getElementById("msg").innerHTML =
+        "✅ Thank you " + name + "! Registered Successfully!";
+});
+</script>
+
+</body>
+</html>
